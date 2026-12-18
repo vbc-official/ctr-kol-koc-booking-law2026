@@ -1,0 +1,17 @@
+{
+  "name": "ctr-kol-koc-booking-law2026",
+  "displayName": "Soạn thảo Hợp đồng thuê KOL/KOC tuân thủ Luật Quảng cáo 75/2025/QH15",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-kol-koc-booking-law2026",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Soạn thảo Hợp đồng thuê KOL/KOC tuân thủ Luật Quảng cáo 75/2025/QH15 - Hợp đồng hợp tác/booking KOL, KOC | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-kol-koc-booking-law2026 cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-kol-koc-booking-law2026"
+  ]
+}
